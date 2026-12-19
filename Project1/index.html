@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MotoVerse | Sports Bikes</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav>
+            <h2 class="logo">MotoVerse</h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#bikes">Bikes</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <p class="subtitle">THE ART OF RIDING</p>
+
+                <h1 id="main-heading">
+                    BEYOND THE <span>LIMITS.</span>
+                </h1>
+
+                <p>
+                    Discover the perfect combination of
+                    performance, power and design.
+                </p>
+
+                <button id="explore-btn">Explore Bikes</button>
+            </div>
+
+            <div class="hero-image">
+                <img src="assets/bike.png" alt="Sports motorcycle">
+            </div>
+
+        </section>
+
+
+        <!-- FEATURED BIKES -->
+        <section class="bikes-section" id="bikes">
+
+            <div class="section-heading">
+                <p class="subtitle">FIND YOUR MACHINE</p>
+                <h2>FEATURED <span>BIKES.</span></h2>
+                <p>Explore machines built for performance and passion.</p>
+            </div>
+
+            <div class="bike-container">
+
+                <div class="bike-card">
+                    <div class="bike-card-image">
+                        <img src="assets/ninja.png" alt="Kawasaki Ninja">
+                    </div>
+
+                    <div class="bike-card-content">
+                        <p class="bike-category">SUPERSPORT</p>
+                        <h3>Kawasaki Ninja</h3>
+                        <p>Precision, performance and aggressive styling.</p>
+                        <a href="#showcase" class="select-bike" data-bike="ninja">Explore Bike →</a>
+                    </div>
+                </div>
+
+                <div class="bike-card">
+                    <div class="bike-card-image">
+                        <img src="assets/r15.png" alt="Yamaha R15">
+                    </div>
+
+                    <div class="bike-card-content">
+                        <p class="bike-category">SPORTS</p>
+                        <h3>Yamaha R15</h3>
+                        <p>Designed for riders who love every corner.</p>
+                        <a href="#showcase" class="select-bike" data-bike="r15">Explore Bike →</a>
+                    </div>
+                </div>
+
+                <div class="bike-card">
+                    <div class="bike-card-image">
+                        <img src="assets/ktm.png" alt="KTM RC">
+                    </div>
+
+                    <div class="bike-card-content">
+                        <p class="bike-category">TRACK INSPIRED</p>
+                        <h3>KTM RC</h3>
+                        <p>Bold character with a racing-inspired attitude.</p>
+                        <a href="#showcase" class="select-bike" data-bike="ktm">Explore Bike →</a>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BIKE SHOWCASE -->
+
+<section class="showcase-section" id="showcase">
+
+    <div class="showcase-content">
+        <p class="subtitle" id="showcase-category">FEATURED MOTORCYCLE</p>
+
+        <h2 id="showcase-name">KAWASAKI NINJA</h2>
+
+        <p id="showcase-description">
+            Precision, performance and aggressive styling.
+        </p>
+
+        <button id="showcase-btn">Explore Bikes</button>
+    </div>
+
+    <div class="bike-navigation">
+    <button id="prev-bike">← Previous</button>
+    <button id="next-bike">Next →</button>
+</div>
+
+    <div class="showcase-image">
+        <img
+            src="assets/ninja.png"
+            id="showcase-bike-image"
+            alt="Kawasaki Ninja motorcycle">
+    </div>
+
+</section>
+
+
+
+        <!-- ABOUT SECTION -->
+        <section class="about-section" id="about">
+
+            <div class="section-heading">
+                <p class="subtitle">OUR WORLD</p>
+                <h2>MORE THAN JUST <span>BIKES.</span></h2>
+            </div>
+
+            <p class="about-description">
+                MotoVerse is a space for motorcycle enthusiasts.
+                Discover machines, explore designs and experience
+                the passion behind the world of sports bikes.
+            </p>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="contact-section" id="contact">
+
+            <div class="section-heading">
+                <p class="subtitle">LET'S CONNECT</p>
+                <h2>JOIN THE <span>RIDE.</span></h2>
+                <p>Have a question? Get in touch with us.</p>
+            </div>
+
+            <form class="contact-form" id="contact-form">
+
+                <input type="text" placeholder="Your Name" required>
+
+                <input type="email" placeholder="Your Email" required>
+
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <h2 class="logo">MotoVerse</h2>
+
+        <p>THE ART OF RIDING.</p>
+
+        <p class="copyright">
+            © 2026 MotoVerse. All Rights Reserved.
+        </p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
